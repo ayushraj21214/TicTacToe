@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <header>
+            <h1>TIC TAC TOE</h1>
+            <p class="subtitle">The Ultimate X and O Challenge</p>
+        </header>
+
+        <section id="menu-screen" class="screen">
+            <h2>Welcome, Players!</h2>
+            <p class="welcome-text">Ready for a battle of X and O?</p>
+
+            <div class="menu-scoreboard">
+                <div class="score-card x-card">
+                    <span>PLAYER X</span>
+                    <strong id="menu-x-score">0</strong>
+                </div>
+                <div class="score-card o-card">
+                    <span>PLAYER O</span>
+                    <strong id="menu-o-score">0</strong>
+                </div>
+                <div class="score-card draw-card">
+                    <span>DRAWS</span>
+                    <strong id="menu-draw-score">0</strong>
+                </div>
+            </div>
+
+            <button id="play-button" class="primary-button">PLAY GAME</button>
+            <button id="reset-score-button" class="secondary-button">RESET RECORD</button>
+        </section>
+
+        <section id="game-screen" class="screen hidden">
+            <div class="scoreboard">
+                <div class="score-card x-card">
+                    <span>PLAYER X</span>
+                    <strong id="x-score">0</strong>
+                </div>
+                <div class="score-card o-card">
+                    <span>PLAYER O</span>
+                    <strong id="o-score">0</strong>
+                </div>
+                <div class="score-card draw-card">
+                    <span>DRAWS</span>
+                    <strong id="draw-score">0</strong>
+                </div>
+            </div>
+
+            <div id="turn-indicator" class="turn-indicator">
+                PLAYER X'S TURN
+            </div>
+
+            <div id="board" class="board">
+                <button class="cell" data-index="0" aria-label="Cell 1"></button>
+                <button class="cell" data-index="1" aria-label="Cell 2"></button>
+                <button class="cell" data-index="2" aria-label="Cell 3"></button>
+                <button class="cell" data-index="3" aria-label="Cell 4"></button>
+                <button class="cell" data-index="4" aria-label="Cell 5"></button>
+                <button class="cell" data-index="5" aria-label="Cell 6"></button>
+                <button class="cell" data-index="6" aria-label="Cell 7"></button>
+                <button class="cell" data-index="7" aria-label="Cell 8"></button>
+                <button class="cell" data-index="8" aria-label="Cell 9"></button>
+            </div>
+
+            <div id="game-result" class="game-result hidden">
+                <h2 id="result-message">PLAYER X WINS!</h2>
+                <p>MATCH OVER</p>
+                <button id="play-again-button" class="primary-button">PLAY AGAIN</button>
+                <button id="main-menu-button" class="secondary-button">MAIN MENU</button>
+            </div>
+        </section>
+
+        <footer>
+            <p>Made for the love of gaming</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
